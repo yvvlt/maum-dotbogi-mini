@@ -20,7 +20,7 @@ export default function EmotionCard({ mainKey, details, cause, intensity, also }
         <View style={{ alignItems: 'flex-end' }}>
           <View style={{ flexDirection: 'row' }}>
             {[1, 2, 3, 4, 5].map((n) => (
-              <View key={n} style={[styles.bar, { backgroundColor: n <= intensity ? main.color : '#ffffff' }]} />
+              <View key={n} style={[styles.bar, { backgroundColor: n <= intensity ? main.color : COLORS.inner }]} />
             ))}
           </View>
           <Text style={styles.degree}>{DEGREES[intensity]}</Text>
@@ -34,7 +34,7 @@ export default function EmotionCard({ mainKey, details, cause, intensity, also }
           </View>
         ))}
         {also.map((w) => (
-          <View key={w} style={[styles.tag, { backgroundColor: '#ffffff', borderWidth: 1, borderColor: main.color }]}>
+          <View key={w} style={[styles.tag, { backgroundColor: COLORS.inner, borderWidth: 1, borderColor: main.color }]}>
             <Text style={[styles.tagText, { color: main.color }]}>+ {w}</Text>
           </View>
         ))}
@@ -52,5 +52,5 @@ const styles = StyleSheet.create({
   degree: { fontSize: 11, color: COLORS.sub, marginTop: 4 },
   wrap: { flexDirection: 'row', flexWrap: 'wrap', marginTop: 12 },
   tag: { borderRadius: 12, paddingHorizontal: 10, paddingVertical: 5, marginRight: 6, marginBottom: 6 },
-  tagText: { fontSize: 13, color: '#ffffff', fontWeight: 'bold' },
+  tagText: { fontSize: 13, color: COLORS.onPoint, fontWeight: 'bold' },
 });

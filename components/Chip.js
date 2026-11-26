@@ -9,7 +9,7 @@ export default function Chip({ label, selected, color = COLORS.point, onPress })
       style={[styles.chip, selected && { backgroundColor: color, borderColor: color }]}
       onPress={onPress}
     >
-      <Text style={[styles.text, selected && { color: '#ffffff', fontWeight: 'bold' }]}>{label}</Text>
+      <Text style={[styles.text, selected && { color: COLORS.onPoint, fontWeight: 'bold' }]}>{label}</Text>
     </TouchableOpacity>
   );
 }
@@ -17,7 +17,7 @@ export default function Chip({ label, selected, color = COLORS.point, onPress })
 const styles = StyleSheet.create({
   chip: {
     paddingHorizontal: 14, paddingVertical: 9, borderRadius: 20, marginRight: 8, marginBottom: 8,
-    borderWidth: 1, borderColor: COLORS.line, backgroundColor: '#ffffff',
+    borderWidth: 1, borderColor: COLORS.line, backgroundColor: COLORS.inner,
   },
   text: { fontSize: 14, color: COLORS.text },
 });

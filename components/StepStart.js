@@ -15,7 +15,7 @@ export default function StepStart({ rawText, setRawText, onNext }) {
       <TextInput
         style={styles.input}
         placeholder="예) 오늘 너무 짜증 나"
-        placeholderTextColor="#B5BCC4"
+        placeholderTextColor="#6F6E9A"
         value={rawText}
         maxLength={60}
         onChangeText={(text) => setRawText(text)}
@@ -40,11 +40,11 @@ const styles = StyleSheet.create({
   q: { fontSize: 19, fontWeight: 'bold', color: COLORS.text },
   help: { fontSize: 13, color: COLORS.sub, marginTop: 8, lineHeight: 20 },
   input: {
-    borderWidth: 1, borderColor: COLORS.line, borderRadius: 14, backgroundColor: '#FAF8F5',
+    borderWidth: 1, borderColor: COLORS.line, borderRadius: 14, backgroundColor: COLORS.inner,
     paddingHorizontal: 14, paddingVertical: 14, fontSize: 16, color: COLORS.text, marginTop: 18,
   },
   small: { fontSize: 12, color: COLORS.sub, marginTop: 16, marginBottom: 8 },
   wrap: { flexDirection: 'row', flexWrap: 'wrap' },
   btn: { backgroundColor: COLORS.point, borderRadius: 14, paddingVertical: 15, alignItems: 'center', marginTop: 14 },
-  btnText: { color: '#ffffff', fontSize: 16, fontWeight: 'bold' },
+  btnText: { color: COLORS.onPoint, fontSize: 16, fontWeight: 'bold' },
 });

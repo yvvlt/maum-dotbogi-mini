@@ -53,5 +53,5 @@ const styles = StyleSheet.create({
   empty: { backgroundColor: COLORS.card, borderRadius: 18, padding: 30, alignItems: 'center' },
   emptyText: { fontSize: 15, color: COLORS.sub },
   startBtn: { backgroundColor: COLORS.point, borderRadius: 12, paddingHorizontal: 20, paddingVertical: 11, marginTop: 14 },
-  startText: { color: '#ffffff', fontWeight: 'bold' },
+  startText: { color: COLORS.onPoint, fontWeight: 'bold' },
 });

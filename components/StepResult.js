@@ -44,17 +44,17 @@ export default function StepResult({ rawText, resultText, setResultText, cardPro
 const styles = StyleSheet.create({
   card: { backgroundColor: COLORS.card, borderRadius: 22, padding: 20 },
   q: { fontSize: 19, fontWeight: 'bold', color: COLORS.text, marginBottom: 14 },
-  compare: { backgroundColor: '#FAF8F5', borderRadius: 16, padding: 14, marginBottom: 14 },
+  compare: { backgroundColor: COLORS.inner, borderRadius: 16, padding: 14, marginBottom: 14 },
   small: { fontSize: 12, color: COLORS.sub },
   before: { fontSize: 15, color: COLORS.sub, marginTop: 4 },
   arrow: { fontSize: 18, color: COLORS.sub, textAlign: 'center', marginVertical: 6 },
   input: {
-    backgroundColor: '#ffffff', borderWidth: 1, borderColor: COLORS.line, borderRadius: 12,
+    backgroundColor: COLORS.card, borderWidth: 1, borderColor: COLORS.line, borderRadius: 12,
     padding: 12, fontSize: 17, fontWeight: 'bold', color: COLORS.text, marginTop: 6, minHeight: 70,
   },
   note: { fontSize: 11, color: COLORS.sub, marginTop: 8 },
   saveBtn: { backgroundColor: COLORS.point, borderRadius: 14, paddingVertical: 15, alignItems: 'center', marginTop: 16 },
-  saveText: { color: '#ffffff', fontSize: 16, fontWeight: 'bold' },
+  saveText: { color: COLORS.onPoint, fontSize: 16, fontWeight: 'bold' },
   btnRow: { flexDirection: 'row', justifyContent: 'space-between', marginTop: 14 },
   link: { fontSize: 14, color: COLORS.sub, padding: 4 },
 });

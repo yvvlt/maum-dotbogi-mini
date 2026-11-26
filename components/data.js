@@ -4,7 +4,7 @@
 
 export const EMOTIONS = [
   {
-    key: 'joy', label: '기쁨', emoji: '😊', color: '#F2C14E', light: '#FDF4D9',
+    key: 'joy', label: '기쁨', emoji: '😊', color: '#F5CB5C', light: '#38331F',
     and: '기쁘고', end: '기뻐',
     details: [
       { word: '뿌듯함', and: '뿌듯하고', end: '뿌듯해' },
@@ -15,7 +15,7 @@ export const EMOTIONS = [
     ],
   },
   {
-    key: 'sad', label: '슬픔', emoji: '😢', color: '#6C9BD2', light: '#E5EEF8',
+    key: 'sad', label: '슬픔', emoji: '😢', color: '#7FB0EE', light: '#1F2D48',
     and: '슬프고', end: '슬퍼',
     details: [
       { word: '속상함', and: '속상하고', end: '속상해' },
@@ -26,7 +26,7 @@ export const EMOTIONS = [
     ],
   },
   {
-    key: 'anger', label: '분노', emoji: '😠', color: '#E46C5B', light: '#FBE5E1',
+    key: 'anger', label: '분노', emoji: '😠', color: '#F27D6D', light: '#3B2228',
     and: '화가 나고', end: '화가 나',
     details: [
       { word: '짜증', and: '짜증 나고', end: '짜증 나' },
@@ -37,7 +37,7 @@ export const EMOTIONS = [
     ],
   },
   {
-    key: 'fear', label: '두려움', emoji: '😰', color: '#9B7FD1', light: '#EEE8F8',
+    key: 'fear', label: '두려움', emoji: '😰', color: '#B59AF2', light: '#2C2550',
     and: '두렵고', end: '두려워',
     details: [
       { word: '불안', and: '불안하고', end: '불안해' },
@@ -48,7 +48,7 @@ export const EMOTIONS = [
     ],
   },
   {
-    key: 'surprise', label: '놀람', emoji: '😮', color: '#F09A4E', light: '#FDEBDB',
+    key: 'surprise', label: '놀람', emoji: '😮', color: '#F5A865', light: '#3A2A22',
     and: '놀랍고', end: '놀라워',
     details: [
       { word: '당황', and: '당황스럽고', end: '당황스러워' },
@@ -58,7 +58,7 @@ export const EMOTIONS = [
     ],
   },
   {
-    key: 'calm', label: '평온', emoji: '😌', color: '#5DB58F', light: '#E2F3EB',
+    key: 'calm', label: '평온', emoji: '😌', color: '#6FD3A6', light: '#1C3934',
     and: '평온하고', end: '평온해',
     details: [
       { word: '편안함', and: '편안하고', end: '편안해' },
@@ -83,13 +83,17 @@ export const CAUSES = [
 // 강도 1~5 에 따라 문장에 붙는 말
 export const DEGREES = ['', '살짝', '조금', '꽤', '많이', '정말 많이'];
 
+// 우주(밤하늘) 테마 색상
 export const COLORS = {
-  bg: '#F4F1EC',      // 화면 배경 (따뜻한 미색)
-  card: '#FFFFFF',
-  text: '#33404D',
-  sub: '#8A94A0',
-  line: '#E6E1DA',
-  point: '#4F6D8F',   // 주요 버튼
+  bg: '#14142B',       // 화면 배경 (밤하늘)
+  card: '#20214A',     // 카드
+  inner: '#2A2B58',    // 입력창 · 카드 안쪽 상자
+  text: '#F1EFFA',     // 밝은 글자
+  sub: '#A3A1CC',      // 보조 글자
+  line: '#3A3B70',     // 테두리
+  point: '#B8B4F8',    // 주요 버튼 (연보라)
+  onPoint: '#191934',  // 밝은 버튼 위 글자
+  star: '#F6E3A1',     // 별 색
 };
 
 // key로 감정 범주 찾기

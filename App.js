@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 import Header from './components/Header';
+import StarField from './components/StarField';
 import ExpressFlow from './components/ExpressFlow';
 import RecordList from './components/RecordList';
 import { COLORS, toDateStr } from './components/data';
@@ -60,6 +61,7 @@ export default function App() {
 
   return (
     <View style={styles.container}>
+      <StarField />
       <ScrollView contentContainerStyle={styles.scroll}>
         <View style={styles.inner}>
           <Header tab={tab} onChange={setTab} count={records.length} />
@@ -72,7 +74,7 @@ export default function App() {
 
       {toast != '' && (
         <View style={styles.toast}>
-          <Text style={{ color: '#ffffff' }}>{toast}</Text>
+          <Text style={{ color: COLORS.onPoint, fontWeight: 'bold' }}>{toast}</Text>
         </View>
       )}
     </View>
@@ -85,6 +87,6 @@ const styles = StyleSheet.create({
   inner: { width: '100%', maxWidth: 560, alignSelf: 'center' },
   toast: {
     position: 'absolute', bottom: 40, alignSelf: 'center',
-    backgroundColor: 'rgba(51,64,77,0.92)', paddingHorizontal: 18, paddingVertical: 10, borderRadius: 20,
+    backgroundColor: COLORS.point, paddingHorizontal: 18, paddingVertical: 10, borderRadius: 20,
   },
 });

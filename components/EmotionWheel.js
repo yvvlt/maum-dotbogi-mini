@@ -47,7 +47,7 @@ export default function EmotionWheel({ mainKey, setMainKey, details, setDetails,
               onPress={() => selectMain(e.key)}
             >
               <Text style={{ fontSize: 22 }}>{e.emoji}</Text>
-              <Text style={[styles.bubbleText, isOn && { color: '#ffffff' }]}>{e.label}</Text>
+              <Text style={[styles.bubbleText, isOn && { color: COLORS.onPoint }]}>{e.label}</Text>
             </TouchableOpacity>
           );
         })}
@@ -102,15 +102,15 @@ const styles = StyleSheet.create({
   bubbleText: { fontSize: 13, fontWeight: 'bold', color: COLORS.text, marginTop: 2 },
   center: {
     position: 'absolute', left: SIZE / 2 - 40, top: SIZE / 2 - 40, width: 80, height: 80, borderRadius: 40,
-    alignItems: 'center', justifyContent: 'center', backgroundColor: '#FAF8F5', borderWidth: 2, borderColor: COLORS.line,
+    alignItems: 'center', justifyContent: 'center', backgroundColor: COLORS.inner, borderWidth: 2, borderColor: COLORS.line,
   },
   centerText: { fontSize: 14, fontWeight: 'bold', color: COLORS.text, textAlign: 'center' },
   label: { fontSize: 14, fontWeight: 'bold', color: COLORS.text, marginBottom: 10 },
   wrap: { flexDirection: 'row', flexWrap: 'wrap' },
   small: { fontSize: 12, color: COLORS.sub, marginTop: 2 },
   btnRow: { flexDirection: 'row', marginTop: 18 },
-  backBtn: { flex: 1, borderRadius: 14, paddingVertical: 14, alignItems: 'center', backgroundColor: '#EFEBE5', marginRight: 8 },
+  backBtn: { flex: 1, borderRadius: 14, paddingVertical: 14, alignItems: 'center', backgroundColor: COLORS.inner, marginRight: 8 },
   backText: { color: COLORS.text, fontSize: 15 },
   nextBtn: { flex: 2, borderRadius: 14, paddingVertical: 14, alignItems: 'center', backgroundColor: COLORS.point },
-  nextText: { color: '#ffffff', fontSize: 15, fontWeight: 'bold' },
+  nextText: { color: COLORS.onPoint, fontSize: 15, fontWeight: 'bold' },
 });

@@ -14,7 +14,7 @@ export default function StepIndicator({ step }) {
         return (
           <View key={name} style={styles.item}>
             <View style={[styles.circle, done && styles.circleOn]}>
-              <Text style={[styles.num, done && { color: '#ffffff' }]}>{num}</Text>
+              <Text style={[styles.num, done && { color: COLORS.onPoint }]}>{num}</Text>
             </View>
             <Text style={[styles.name, num == step && { color: COLORS.text, fontWeight: 'bold' }]}>{name}</Text>
           </View>
@@ -29,7 +29,7 @@ const styles = StyleSheet.create({
   item: { flex: 1, alignItems: 'center' },
   circle: {
     width: 26, height: 26, borderRadius: 13, alignItems: 'center', justifyContent: 'center',
-    backgroundColor: '#E9E4DC',
+    backgroundColor: COLORS.inner,
   },
   circleOn: { backgroundColor: COLORS.point },
   num: { fontSize: 12, color: COLORS.sub, fontWeight: 'bold' },

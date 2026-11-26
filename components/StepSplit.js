@@ -41,7 +41,7 @@ export default function StepSplit({ mainKey, details, cause, setCause, intensity
               style={[
                 styles.dot,
                 { width: 18 + n * 5, height: 18 + n * 5, borderRadius: 30 },
-                n <= intensity ? { backgroundColor: main.color } : { backgroundColor: '#EFEBE5' },
+                n <= intensity ? { backgroundColor: main.color } : { backgroundColor: COLORS.inner },
               ]}
             />
             <Text style={[styles.levelText, intensity == n && { color: COLORS.text, fontWeight: 'bold' }]}>{DEGREES[n]}</Text>
@@ -87,8 +87,8 @@ const styles = StyleSheet.create({
   alsoRow: { flexDirection: 'row', alignItems: 'flex-start' },
   alsoTitle: { width: 48, fontSize: 12, fontWeight: 'bold', marginTop: 10 },
   btnRow: { flexDirection: 'row', marginTop: 14 },
-  backBtn: { flex: 1, borderRadius: 14, paddingVertical: 14, alignItems: 'center', backgroundColor: '#EFEBE5', marginRight: 8 },
+  backBtn: { flex: 1, borderRadius: 14, paddingVertical: 14, alignItems: 'center', backgroundColor: COLORS.inner, marginRight: 8 },
   backText: { color: COLORS.text, fontSize: 15 },
   nextBtn: { flex: 2, borderRadius: 14, paddingVertical: 14, alignItems: 'center', backgroundColor: COLORS.point },
-  nextText: { color: '#ffffff', fontSize: 15, fontWeight: 'bold' },
+  nextText: { color: COLORS.onPoint, fontSize: 15, fontWeight: 'bold' },
 });

@@ -36,7 +36,7 @@ export default function RecordItem({ record, onUpdate, onDelete }) {
             <Text key={w} style={[styles.tag, { backgroundColor: main.light, color: main.color }]}>{w}</Text>
           ))}
           {record.also.map((w) => (
-            <Text key={w} style={[styles.tag, { backgroundColor: '#F2EFEA', color: COLORS.sub }]}>+ {w}</Text>
+            <Text key={w} style={[styles.tag, { backgroundColor: COLORS.inner, color: COLORS.sub }]}>+ {w}</Text>
           ))}
         </View>
         {!editing && <Text style={styles.result}>{record.resultText}</Text>}
@@ -55,7 +55,7 @@ export default function RecordItem({ record, onUpdate, onDelete }) {
                 style={[styles.levelBtn, level == n && { backgroundColor: main.color, borderColor: main.color }]}
                 onPress={() => setLevel(n)}
               >
-                <Text style={[styles.levelText, level == n && { color: '#ffffff' }]}>{n}</Text>
+                <Text style={[styles.levelText, level == n && { color: COLORS.onPoint }]}>{n}</Text>
               </TouchableOpacity>
             ))}
           </View>
@@ -89,7 +89,7 @@ const styles = StyleSheet.create({
   raw: { fontSize: 12, color: COLORS.sub, marginTop: 6 },
   input: {
     borderWidth: 1, borderColor: COLORS.line, borderRadius: 12, padding: 10, fontSize: 15,
-    color: COLORS.text, marginTop: 8, minHeight: 60, backgroundColor: '#FAF8F5',
+    color: COLORS.text, marginTop: 8, minHeight: 60, backgroundColor: COLORS.inner,
   },
   levelRow: { flexDirection: 'row', alignItems: 'center', marginTop: 10 },
   small: { fontSize: 13, color: COLORS.sub, marginRight: 8 },
@@ -99,8 +99,8 @@ const styles = StyleSheet.create({
   },
   levelText: { fontSize: 13, color: COLORS.text },
   btnRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginTop: 14 },
-  delete: { color: '#C0504D', fontSize: 14, padding: 4 },
+  delete: { color: '#FF8E8E', fontSize: 14, padding: 4 },
   cancel: { color: COLORS.sub, fontSize: 14, padding: 8, marginRight: 6 },
   saveBtn: { backgroundColor: COLORS.point, borderRadius: 10, paddingHorizontal: 18, paddingVertical: 8 },
-  saveText: { color: '#ffffff', fontWeight: 'bold' },
+  saveText: { color: COLORS.onPoint, fontWeight: 'bold' },
 });
